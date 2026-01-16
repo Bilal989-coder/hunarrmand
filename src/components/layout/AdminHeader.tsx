@@ -104,7 +104,7 @@ export function AdminHeader() {
             <DropdownMenuTrigger asChild>
               <Button variant="ghost" className="flex items-center gap-2 pl-2 pr-2 sm:pr-3 h-9">
                 <Avatar className="h-7 w-7 sm:h-8 sm:w-8">
-                  <AvatarImage src={hunarrmandIcon} alt="Admin" />
+                  <AvatarImage  alt="Admin" />
                   <AvatarFallback className="bg-primary text-primary-foreground text-xs sm:text-sm">
                     {user?.name?.charAt(0) || 'A'}
                   </AvatarFallback>

@@ -73,6 +73,18 @@
     --chart-5: 142 76% 36%;
   }
 
+  /* Hide scrollbar but keep scrolling */
+.sidebar-scroll {
+  overflow-y: auto;
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Chrome, Edge, Safari */
+.sidebar-scroll::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
+
   .dark {
     --background: 222 47% 8%;
     --foreground: 210 40% 98%;
